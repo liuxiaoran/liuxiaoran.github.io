@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="起来了么 - 帮你把想要的人生，变成今天可以走的一小步">
+    <title>起来了么 - 技术支持</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background: linear-gradient(135deg, #F8F6F2 0%, #FFFEF8 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 40px;
+            margin-top: 40px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .app-name {
+            font-size: 36px;
+            font-weight: 300;
+            color: #333;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-top: 8px;
+        }
+        
+        .tagline {
+            font-size: 20px;
+            color: #90c9b5;
+            font-weight: 400;
+            margin-top: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            color: #90c9b5;
+            font-weight: 400;
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 4px solid #90c9b5;
+        }
+        
+        .content {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .intro-text {
+            font-size: 17px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+        
+        .value-props {
+            margin-top: 30px;
+        }
+        
+        .value-item {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: #f8f8f8;
+            border-radius: 12px;
+            border-left: 4px solid #90c9b5;
+        }
+        
+        .value-icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+        
+        .value-title {
+            font-size: 18px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .value-desc {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 8px;
+        }
+        
+        .value-quote {
+            font-size: 15px;
+            color: #90c9b5;
+            font-weight: 400;
+            font-style: italic;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: #f8f8f8;
+            border-radius: 8px;
+        }
+        
+        .contact-label {
+            font-weight: 500;
+            color: #333;
+            min-width: 100px;
+        }
+        
+        .contact-value {
+            color: #666;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-question {
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        
+        .faq-answer {
+            color: #666;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+        
+        .slogan {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #f0f0f0;
+        }
+        
+        .slogan-main {
+            font-size: 22px;
+            color: #90c9b5;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+        
+        .slogan-sub {
+            font-size: 16px;
+            color: #999;
+            font-style: italic;
+            letter-spacing: 2px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(144, 201, 181, 0.1) 0%, rgba(144, 201, 181, 0.05) 100%);
+            border: 1px solid rgba(144, 201, 181, 0.2);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        
+        .highlight-text {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+            text-align: center;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+                margin-top: 20px;
+            }
+            
+            .app-name {
+                font-size: 28px;
+            }
+            
+            .tagline {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 20px;
+            }
+            
+            .value-item {
+                padding: 20px;
+            }
+            
+            .contact-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .contact-label {
+                margin-bottom: 5px;
+            }
+            
+            .slogan-main {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="app-name">起来了么</h1>
+            <p class="subtitle">把你想要的人生，变成今天的待办</p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">关于应用</h2>
+            <div class="content">
+                <p class="intro-text">
+                    <strong>起来了么</strong>，是一款帮你把人生目标变成每日行动的 ToDo 应用。
+                </p>
+                <p class="intro-text">
+                    从「我想要怎样的人生」，到「我今天该做什么」，<br>
+                    陪你一步步执行、复盘、坚持下去。
+                </p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">联系我们</h2>
+            <div class="content">
+                <div class="contact-item">
+                    <span class="contact-label">公众号：</span>
+                    <span class="contact-value">程序员眼罩</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">抖音：</span>
+                    <span class="contact-value">程序员眼罩</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">小红书：</span>
+                    <span class="contact-value">程序员眼罩</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">常见问题</h2>
+            <div class="content">
+                <div class="faq-item">
+                    <div class="faq-question">Q: 如何反馈问题？</div>
+                    <div class="faq-answer">A: 请通过公众号「程序员眼罩」联系我们，我们会尽快回复。</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slogan">
+            <p class="slogan-main">今天，就这一件。</p>
+            <p class="slogan-sub">人生不是一跃而起，而是每天向前一步</p>
+        </div>
+    </div>
+</body>
+</html>
